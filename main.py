@@ -642,7 +642,7 @@ async def txt_handler(bot: Client, m: Message):
                                                         
             elif "d1d34p8vz63oiq" in url or "sec1.pw.live" in url:
              #vid_id =  url.split('/')[-2]
-             #url = f"https://anonymouspwplayer-b99f57957198.herokuapp.com/pw?url={url}?token={PW}"
+             #url = f"https://anonymouspwplayer.rarestudy.site/pw?url={url}&token={pw_token}"
              url =  f"{api_url}pw-dl?url={url}&token={token}&authorization={api_token}&q={raw_text2}"
 
             
